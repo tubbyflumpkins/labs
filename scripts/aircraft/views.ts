@@ -1,0 +1,12 @@
+import { writeFileSync, mkdirSync } from 'fs';
+import { buildGoose } from '../../src/lib/aircraft/goose/build';
+import { GOOSE_DEFAULTS } from '../../src/lib/aircraft/goose/params';
+import { viewSvg } from '../../src/lib/aircraft/kernel/project';
+const out = process.argv[2] ?? 'out';
+const which = (process.argv[3] ?? 'side,top,front,iso').split(',');
+const px = Number(process.argv[4] ?? 14);
+const group = process.argv[5];
+mkdirSync(out, { recursive: true });
+const m = buildGoose(GOOSE_DEFAULTS);
+for (const v of which) writeFileSync(`${out}/view-${v}${group ? '-' + group : ''}.svg`, viewSvg(m.parts, v, px, group ? (p) => group.split('+').includes(p.group) || group.split('+').includes(p.id) : undefined));
+console.log('ok');

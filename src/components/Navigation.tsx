@@ -9,6 +9,7 @@ export default function Navigation() {
   const navItems = [
     { href: '/', label: 'Shelf Generator' },
     { href: '/corner', label: 'Corner Shelf Generator' },
+    { href: '/aircraft', label: 'Aircraft' },
   ];
 
   return (
@@ -23,7 +24,7 @@ export default function Navigation() {
           {/* Navigation Links */}
           <ul style={{ display: 'flex', alignItems: 'center', gap: '32px', listStyle: 'none' }}>
             {navItems.map((item) => {
-              const isActive = pathname === item.href;
+              const isActive = item.href === '/' ? pathname === '/' : pathname === item.href || pathname.startsWith(item.href + '/');
               return (
                 <li key={item.href}>
                   <Link

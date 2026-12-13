@@ -6,22 +6,30 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "verify:goose": "tsx scripts/aircraft/verify-goose.ts",
+    "export:goose": "tsx scripts/aircraft/export-goose.ts",
+    "draw:goose": "tsx scripts/aircraft/drawing.ts"
   },
   "dependencies": {
+    "clipper-lib": "^6.4.2",
     "framer-motion": "^12.27.1",
     "next": "16.1.3",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/clipper-lib": "^6.4.0",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/three": "^0.187.0",
     "eslint": "^9",
     "eslint-config-next": "16.1.3",
     "tailwindcss": "^4",
+    "tsx": "^4.23.16",
     "typescript": "^5"
   }
 }

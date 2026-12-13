@@ -1,0 +1,109 @@
+id,name,group,qty,width_in,height_in
+F016,"Hull frame, station 16.0",hull,1,7.40,8.31
+F028,"Hull frame, station 28.0",hull,1,9.31,10.15
+F040,"Hull bulkhead, station 40.0",hull,1,10.44,11.34
+F052,"Hull frame, station 52.0",hull,1,11.16,12.24
+F064,"Hull frame, station 64.0",hull,1,11.48,12.96
+F076,"Hull frame, station 76.0",hull,1,11.75,13.40
+F088,"Hull frame, station 88.0",hull,1,11.92,13.76
+F112,"Hull frame, station 112.0",hull,1,12.00,19.16
+F123,"Hull bulkhead, station 122.8",hull,1,12.00,19.71
+F134,"Hull frame, station 133.6",hull,1,12.00,20.07
+F144,"Hull frame, station 144.4",hull,1,12.00,20.29
+F155,"Hull frame, station 155.2",hull,1,12.00,20.38
+F166,"Hull frame, station 166.0",hull,1,12.00,20.38
+F180,"Hull frame, station 180.0",hull,1,12.00,20.33
+F196,"Hull frame, station 196.0",hull,1,12.00,18.81
+F206,"Hull frame, station 206.0",hull,1,12.00,18.35
+F216,"Hull frame, station 216.0",hull,1,12.00,17.87
+F226,"Hull frame, station 226.0",hull,1,12.00,17.35
+F240,"Hull frame, station 240.0",hull,1,11.72,16.59
+F251,"Hull bulkhead, station 251.3",hull,1,11.27,16.00
+F263,"Hull frame, station 262.6",hull,1,10.69,15.43
+F274,"Hull frame, station 273.9",hull,1,10.12,14.90
+F285,"Hull frame, station 285.1",hull,1,9.71,14.37
+F296,"Hull frame, station 296.4",hull,1,9.25,13.79
+F308,"Hull frame, station 307.7",hull,1,8.76,13.27
+F319,"Hull bulkhead, station 319.0",hull,1,8.29,12.75
+F335,"Hull frame, station 335.0",hull,1,7.49,10.93
+F346,"Hull frame, station 346.4",hull,1,6.92,10.09
+F358,"Hull frame, station 357.8",hull,1,6.34,9.27
+F369,"Hull frame, station 369.1",hull,1,5.74,8.49
+F381,"Hull frame, station 380.5",hull,1,5.15,7.66
+F392,"Hull frame, station 391.9",hull,1,4.51,6.87
+F403,"Hull frame, station 403.3",hull,1,3.85,6.07
+F415,"Hull frame, station 414.6",hull,1,3.20,5.27
+F426,"Hull frame, station 426.0",hull,1,2.50,4.48
+SPINE,"Top spine, centre wing rib, fin and rudder",hull,1,90.20,26.28
+KEEL,"Keel with stem, step and sternpost",hull,1,87.62,16.37
+L1,"Forebody chine longeron",hull,2,32.74,5.86
+L2,"Afterbody chine longeron",hull,2,28.38,2.62
+L3,"Waist longeron",hull,2,82.82,5.43
+L4,"Cabin top longeron",hull,2,49.54,4.53
+R028,"Wing root rib and hull saddle",wing,2,23.75,4.61
+R040,"Wing rib, station 40.0",wing,2,23.20,3.48
+R052,"Wing rib, station 52.0",wing,2,22.66,3.35
+R064,"Nacelle side plate and wing rib, station 64",wing,2,28.98,7.94
+NK,"Nacelle keel, engine bearer and wing rib",nacelle,2,33.51,9.28
+R088,"Nacelle side plate and wing rib, station 88",wing,2,28.20,7.94
+R097,"Wing rib, station 97.0",wing,2,20.61,2.87
+R109,"Wing rib, station 109.0",wing,2,20.07,2.75
+R123,"Wing rib, station 123.0",wing,2,19.43,2.61
+R137,"Wing rib, station 137.0",wing,2,18.80,2.47
+R151,"Wing rib, station 151.0",wing,2,18.16,2.34
+R165,"Wing rib, station 165.0",wing,2,17.52,2.21
+R179,"Wing rib, station 179.0",wing,2,16.89,2.09
+R193,"Wing rib, station 193.0",wing,2,16.25,1.97
+R200,"Float pylon: wing rib, struts and float keel",wing,2,21.05,15.30
+R207,"Wing rib, station 207.0",wing,2,15.61,1.85
+R221,"Wing rib, station 221.0",wing,2,14.97,1.74
+R235,"Wing rib, station 235.0",wing,2,14.34,1.63
+R249,"Wing rib, station 249.0",wing,2,13.70,1.52
+R263,"Wing rib, station 263.0",wing,2,12.29,1.34
+R271,"Wing rib, station 271.0",wing,2,11.01,1.19
+MS-A1,"Main spar (two plies glued): ply A, piece 1",wing,1,75.60,4.04
+MS-A2,"Main spar (two plies glued): ply A, piece 2",wing,1,34.40,2.86
+MS-B1,"Main spar (two plies glued): ply B, piece 1",wing,1,34.40,2.86
+MS-B2,"Main spar (two plies glued): ply B, piece 2",wing,1,75.60,4.04
+WF,"Front web (11.6% chord)",wing,2,48.10,3.28
+WH,"Flap and aileron hinge spar (81.6% chord)",wing,2,50.03,2.69
+LE1,"Leading edge, root to nacelle",wing,2,1.38,7.67
+LE2,"Leading edge, nacelle to tip, and tip bow",wing,2,13.99,41.09
+TE,"Trailing edge strip",wing,2,10.06,50.15
+NF,"Firewall: cowl seat",nacelle,2,9.18,9.18
+N2,"Nacelle former, station 122",nacelle,2,8.85,8.48
+N3,"Nacelle former, station 158",nacelle,2,6.20,5.15
+NE,"Engine: R-985 silhouette, carries the cowl",nacelle,2,9.04,8.93
+P1,"Propeller layer 1 of 5 (front to back)",prop,2,3.29,9.48
+P2,"Propeller layer 2 of 5 (front to back)",prop,2,7.30,17.23
+P3,"Propeller layer 3 of 5 (front to back)",prop,2,9.04,18.53
+P4,"Propeller layer 4 of 5 (front to back)",prop,2,9.00,17.17
+P5,"Propeller layer 5 of 5 (front to back)",prop,2,6.89,10.90
+FL09,"Float former, 9 in from the float bow",float,2,3.63,3.47
+FL18,"Float former, 18 in from the float bow",float,2,4.40,4.21
+FL27,"Float former, 27 in from the float bow",float,2,4.58,4.48
+FL36,"Float former, 36 in from the float bow",float,2,4.46,4.53
+FL44,"Float former, 44 in from the float bow",float,2,4.24,4.45
+FL61,"Float former, 61 in from the float bow",float,2,2.84,3.97
+FL69,"Float former, 69 in from the float bow",float,2,1.76,3.68
+FB,"Float brace bulkhead (stands in for the bracing wires)",float,2,14.40,14.23
+T006,"Stabilizer rib, station 6.4",tail,2,11.04,0.93
+T014,"Stabilizer rib, station 14",tail,2,10.68,0.90
+T023,"Stabilizer rib, station 23",tail,2,12.89,1.08
+T032,"Stabilizer rib, station 32",tail,2,12.59,1.05
+T041,"Stabilizer rib, station 41",tail,2,12.12,1.02
+T050,"Stabilizer rib, station 50",tail,2,11.56,0.97
+T059,"Stabilizer rib, station 59",tail,2,10.87,0.92
+T068,"Stabilizer rib, station 68",tail,2,10.07,0.85
+T077,"Stabilizer rib, station 77",tail,2,9.13,0.78
+T086,"Stabilizer rib, station 86",tail,2,8.04,0.69
+T095,"Stabilizer rib, station 95",tail,2,6.75,0.59
+TA,"Stabilizer spar",tail,1,38.84,1.02
+TB,"Elevator spar",tail,1,38.84,0.76
+TF,"Stabilizer and elevator outline",tail,2,14.67,21.18
+V074,"Fin half rib, 73.75 in above the hull reference line",tail,2,14.10,0.71
+V082,"Fin half rib, 81.75 in above the hull reference line",tail,2,13.19,0.67
+V091,"Fin half rib, 90.75 in above the hull reference line",tail,2,11.87,0.61
+V100,"Fin half rib, 99.75 in above the hull reference line",tail,2,10.43,0.54
+V109,"Fin half rib, 109.25 in above the hull reference line",tail,2,8.47,0.46
+COUPON,"Fit coupon: slots 1 to 5 are 0.238, 0.241, 0.244, 0.247, 0.250 in",jig,1,6.00,1.60

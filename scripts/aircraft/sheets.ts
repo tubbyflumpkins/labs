@@ -1,0 +1,12 @@
+import { writeFileSync, mkdirSync } from 'fs';
+import { buildGoose } from '../../src/lib/aircraft/goose/build';
+import { GOOSE_DEFAULTS } from '../../src/lib/aircraft/goose/params';
+import { layoutSheets, sheetSvg } from '../../src/lib/aircraft/kernel/sheets';
+const out = process.argv[2] ?? 'out';
+mkdirSync(out, { recursive: true });
+const p = { ...GOOSE_DEFAULTS, ...(process.argv[3] ? JSON.parse(process.argv[3]) : {}) };
+const m = buildGoose(p);
+const t0 = Date.now();
+const { sheets, unplaced } = layoutSheets(m.cutParts.map((c) => ({ ...c, stock: 'ply' })), { sheetL: p.sheetL, sheetW: p.sheetW, margin: p.sheetMargin, gap: p.partGap, cell: Number(process.argv[4] ?? 0.125), stride: Number(process.argv[5] ?? 2) });
+console.log('nest ms', Date.now() - t0, 'sheets', sheets.length, sheets.map((s) => (s.used * 100).toFixed(0) + '%').join(' '), 'unplaced', unplaced);
+sheets.forEach((s, i) => writeFileSync(`${out}/sheet-${i + 1}.svg`, sheetSvg(s, { preview: true }).replace(/width="[\d.]+in" height="[\d.]+in"/, `width="${s.w * 20}" height="${s.h * 20}"`)));

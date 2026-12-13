@@ -3,8 +3,8 @@ import Navigation from "@/components/Navigation";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Labs - Shelf Generators",
-  description: "Parametric shelf design tools",
+  title: "Labs",
+  description: "Parametric design tools: shelves and plywood aircraft",
 };
 
 export default function RootLayout({
