@@ -105,12 +105,13 @@ Dry fit steps 3 to 8 completely before any glue goes on.
 
 ## Fabrication notes
 
+- **Machine.** AltMill 4 x 8. Its working area is about 49.8 x 104 in (about 98.7 in long with the tool rack fitted), so a full 48 x 96 in sheet cuts in one setup with no tiling.
 - **Stock.** 6 mm (1/4 in) Baltic birch, three 4 x 8 ft sheets. Measure the sheet with calipers and enter it as `t`; nominal 6 mm sheets vary by a few thousandths and the joints care.
-- **Cutter.** 1/8 in. The smallest slot is `t` wide, so a 1/4 in cutter cannot be used at this thickness.
+- **Cutter.** 1/8 in, which needs a 1/8 in collet for the spindle. The smallest slot is `t` wide, so a 1/4 in cutter cannot be used at this thickness.
 - **Hold-down.** The files have no tabs. Add tabs in CAM. The sheets are mostly holes by the end, so screw or tape through the waste as well.
 - **Cut order.** Engrave, then inside cuts (blue), then outside cuts (black).
-- **Machine time.** About 1,220 ft of cut. At 60 in/min in two passes that is roughly 8 hours of cutting. This is an estimate from path length, not a simulated job.
-- **Longest part.** 90.2 in (`SPINE`). It needs the full 8 ft of travel.
+- **Machine time.** About 1,220 ft of cut. At 60 in/min in two passes that is roughly 8 hours of cutting; at 100 in/min, roughly 5. These are estimates from path length, not a simulated job.
+- **Longest part.** 90.2 in (`SPINE`). It runs the length of the sheet, so the sheet goes on square to the long axis.
 - **Cowl.** Prints lip down with no supports. 239 mm across, so it fits a 256 mm bed with 8 mm to spare each side. Brim recommended.
 - **Hanging.** Four cords: one round the main spar each side about 20 in out from the centreline, one round the spine near the bow, one round the spine ahead of the fin. Loop each cord round the member between two ribs or frames. The model weighs about 26 lb in plywood and about 28 lb finished. Fix to the building structure, not to a ceiling grid, and rate each anchor for the whole weight.
 
@@ -130,7 +131,7 @@ Dry fit steps 3 to 8 completely before any glue goes on.
 - **1:4** builds clean but the keel, spine and waist longerons are longer than an 8 ft sheet. Splicing is not implemented.
 - **1/2 in ply** produces an interference at 1:4 and is untested elsewhere. The design is sized for 6 mm.
 - **Frame pitch 16** produces one overlap at the front web. Pitches near 12 are clean.
-- **A 48 x 30 in bed** leaves 16 long parts unplaced. See open items.
+- **A bed shorter than 8 ft** (the LongMill 48 x 30, for example) leaves 16 long parts unplaced. Splitting them is not implemented.
 - Assembly directions are checked joint by joint, but nobody has dry-fitted this. Expect a v0.2 after the first cut.
 
 ## Decisions I made (say if you want any changed)
@@ -142,11 +143,14 @@ Dry fit steps 3 to 8 completely before any glue goes on.
 - Thrust line 58 in above the hull reference line. The Navy drawing scales to 55 and the NACA drawing to 62; I split them.
 - No wheels, cabin floor, seats or windows in this pass.
 
+## Settled
+
+- The CNC is the AltMill 4 x 8, so full sheets and single-piece long members stand.
+
 ## Open items
 
-1. Which CNC is cutting this? The files assume a 4 x 8 ft bed. On the LongMill 48 x 30 the 16 long parts (keel, spine, longerons, spars, trailing edges) would need tiling or scarf joints, which v0.1 does not generate.
-2. Is 6 mm Baltic birch available in 4 x 8? It is more often sold 5 x 5. The sheet size is a variable, but 5 x 5 would force splices in the keel and spine.
-3. Confirm 1:5 (9 ft 10 in span) against the room.
-4. Confirm the ceiling can take 28 lb at four points.
-5. Printed detail for v0.2: radial engine, cockpit, wheels, pilot.
-6. Thrust-line height, and nacelle shape in plan, are the least certain lines. A Grumman nacelle drawing would settle both.
+1. Is 6 mm Baltic birch available in 4 x 8? It is more often sold 5 x 5. The sheet size is a variable, but 5 x 5 would force splices in the keel and spine.
+2. Confirm 1:5 (9 ft 10 in span) against the room.
+3. Confirm the ceiling can take 28 lb at four points.
+4. Printed detail for v0.2: radial engine, cockpit, wheels, pilot.
+5. Thrust-line height, and nacelle shape in plan, are the least certain lines. A Grumman nacelle drawing would settle both.

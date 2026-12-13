@@ -12,7 +12,7 @@ export interface GooseParams {
   kSlot: number;
   /** router bit diameter (in), sets dog-bone relief */
   bit: number;
-  /** sheet long side, short side, edge margin and part gap (in) */
+  /** sheet long side, short side, edge margin and part gap (in). Defaults suit a full sheet on the AltMill 4x8. */
   sheetL: number;
   sheetW: number;
   sheetMargin: number;
